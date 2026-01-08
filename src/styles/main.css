@@ -1,0 +1,5 @@
+@import "normalize.css";
+
+/* Base styles */
+@import "./base/reset.css";
+@import ".base/variables.css";
