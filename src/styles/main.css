@@ -3,4 +3,5 @@
 /* Base styles */
 @import "./base/reset.css";
 @import ".base/variables.css";
-@import "./base/typography.css"
+@import "./base/breakpoints.css";
+@import "./base/typography.css";
