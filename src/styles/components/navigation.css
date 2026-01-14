@@ -11,3 +11,16 @@
     text-decoration: none;
     font-weight: 500;
 }
+
+.nav {}
+.nav_list {}
+.nav_item {}
+.nav_link {}
+
+.header_nav { @extend .nav}
+
+@media (max-width: 1024px) {
+    .header_nav {
+        display: none;
+    }
+}
