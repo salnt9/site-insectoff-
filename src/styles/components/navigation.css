@@ -1,0 +1,13 @@
+.header_nav {
+    /* syles */
+}
+
+.header_menu {
+    display: flex;
+    gap: var(--space-md);
+}
+
+.header_menu-link {
+    text-decoration: none;
+    font-weight: 500;
+}
